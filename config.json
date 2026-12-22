@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "prices": [
+    { "code": "STANDARD_TURNOVER", "name": "Standard Turnover (1 bedroom)", "amountPence": 5500, "unit": "clean" },
+    { "code": "PREMIUM_TURNOVER", "name": "Premium Turnover (1 bedroom)", "amountPence": 7500, "unit": "clean" },
+    { "code": "EXTRA_BEDROOM", "name": "Each extra bedroom", "amountPence": 2000, "unit": "bedroom" },
+    { "code": "ADDON_ESSENTIALS", "name": "Essentials restocking", "amountPence": 1000, "unit": "clean" },
+    { "code": "ADDON_DISHWASHING", "name": "Dishwashing", "amountPence": 1000, "unit": "clean" },
+    { "code": "ADDON_APPLIANCE", "name": "Fridge & microwave clean", "amountPence": 1000, "unit": "clean" }
+  ],
+  "templates": [
+    { "type": "ACCEPTED", "title": "Clean accepted", "text": "Hi {name}, your turnover at {property} on {date} ({time}) is booked in. {cleaner} will be cleaning. Total: {total}." },
+    { "type": "DEPOSIT_REQUEST", "title": "Deposit request", "text": "Hi {name}, to secure your clean at {property} on {date}, please pay the deposit here: {link}" },
+    { "type": "PROOF_SENT", "title": "Photo proof", "text": "Hi {name}, the turnover at {property} on {date} is done and ready for your next guests. Photo proof is attached." },
+    { "type": "ISSUE_FOUND", "title": "Issue found", "text": "Hi {name}, during the clean at {property} on {date} we noticed something that needs your attention. Details and photos are attached." },
+    { "type": "PAYMENT_REMINDER", "title": "Balance reminder", "text": "Hi {name}, a friendly reminder that {amount} for the clean at {property} is due: {link}" },
+    { "type": "REVIEW_REQUEST", "title": "Review request", "text": "Hi {name}, thank you for choosing Airola! If you were happy with the clean at {property}, a short review would mean a lot." },
+    { "type": "REBOOK", "title": "Rebook offer (10% off)", "text": "Hi {name}, book your next turnover at {property} within 7 days and get 10% off. Just reply with your next checkout date." }
+  ],
+  "areas": ["Stratford", "Canary Wharf", "Royal Wharf", "Canning Town", "Hackney Wick", "Bow", "Mile End", "Leyton"]
+}
