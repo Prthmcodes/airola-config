@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "prices": [
-    { "code": "STANDARD_TURNOVER", "name": "Standard Turnover (1 bedroom)", "amountPence": 5500, "unit": "clean" },
+    { "code": "STANDARD_TURNOVER", "name": "Standard Turnover (1 bedroom)", "amountPence": 5900, "unit": "clean" },
     { "code": "PREMIUM_TURNOVER", "name": "Premium Turnover (1 bedroom)", "amountPence": 7500, "unit": "clean" },
     { "code": "EXTRA_BEDROOM", "name": "Each extra bedroom", "amountPence": 2000, "unit": "bedroom" },
     { "code": "ADDON_ESSENTIALS", "name": "Essentials restocking", "amountPence": 1000, "unit": "clean" },
